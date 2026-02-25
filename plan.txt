@@ -1,0 +1,26 @@
+Models:
+
+1. User
+
+- name: String
+- roll no: String
+- branch: String, allowed values = CSE, ECE, EEE, MECH, CIVIL, MATHEMATICS.
+- phone number: String
+- profile: String
+- email: String
+- address: String
+- blood group: String, allowed values = A+, A-, B+, B-, O-, O+, AB-, AB+, other
+- other blood group: String
+- role : Student (default), Admin 
+
+
+
+2. Controllers
+
+- Student can view only his/her details and edit (except : name, roll, branch).
+- Admin can view every user details, create/update/delete users.
+- Users can upload or edit profile image. Use cloud storage like cloudinary or s3 for storing images
+- Use sessions and cookies.
+- Use Google Oauth2.0 for authentication.
+
+
